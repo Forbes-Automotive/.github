@@ -20,7 +20,7 @@ Back in the forum days, enthusiasts shared knowledge freely, helped each other o
 
 - We actively support community discussion and collaboration  
 - We run a Discord server for support, development, and general chat  
-  👉 https://discord.gg/forbesautomotive  
+  👉 https://forbes-automotive.com/discord  
 - Our projects are **open source**, including firmware, PCBs, enclosures, and tooling
 
 Everything is available to inspect, learn from, and improve. Buy one direct from us or get the code and files yourselves, as long as you have fun and get stuck in along the way!
