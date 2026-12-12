@@ -29,7 +29,7 @@ Free Windows tools for working on the cars and modules above.
 
 | Tool | What it does | Download |
 |---|---|---|
-| [HaldexTool](https://github.com/Forbes-Automotive/HaldexTool) | Windows app for reading back and probing Haldex and other AWD controllers (VAG Gen1 to Gen5, Volvo, Saab 9-3 XWD, Ford Kuga, Land Rover FL2/Evoque, Magna) through an OpenHaldex-C6 over USB or Wi-Fi. | See the repo |
+| [HaldexTool](https://github.com/Forbes-Automotive/HaldexTool) | Windows app for reading back and probing Haldex and other AWD controllers (VAG Gen1 to Gen5, Volvo, Saab 9-3 XWD, Ford Kuga, Land Rover FL2/Evoque) through an OpenHaldex-C6 over USB or Wi-Fi. | See the repo |
 | [VDS-USB](https://github.com/Forbes-Automotive/VDS-USB) | KW1281 diagnostics for older VW/Audi modules from a cheap USB K-line cable: faults, live data, coding, adaptation and memory dumps. Also Mk4 cluster patches (needle sweep, CAN clock) and comfort/door module settings. | [Latest release](https://github.com/Forbes-Automotive/VDS-USB/releases/latest) |
 
 ---
